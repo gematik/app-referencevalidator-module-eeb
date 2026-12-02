@@ -18,15 +18,15 @@
     <description>EEB Validation Module</description>
 
     <scm>
-        <url>https://github.com/gematik/app-referencevalidator-valmodule-eeb</url>
-        <connection>scm:git:git://github.com/gematik/app-referencevalidator-valmodule-eeb.git</connection>
-        <developerConnection>scm:git:ssh://git@github.com:gematik/app-referencevalidator-valmodule-eeb.git
+        <url>https://github.com/gematik/app-referencevalidator-module-eeb</url>
+        <connection>scm:git:git://github.com/gematik/app-referencevalidator-module-eeb.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com:gematik/app-referencevalidator-module-eeb.git
         </developerConnection>
     </scm>
 
     <issueManagement>
         <system>GitHub</system>
-        <url>https://github.com/gematik/app-referencevalidator-valmodule-eeb/issues</url>
+        <url>https://github.com/gematik/app-referencevalidator-module-eeb/issues</url>
     </issueManagement>
 
     <organization>
